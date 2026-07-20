@@ -53,12 +53,12 @@ public class Main {
                     
                 case 3:
                     try {
-                        System.out.print("Digite o código da tarefa que deseja concluir: ");
+                        System.out.print("Digite o código: ");
                         int codigoConcluir = scanner.nextInt();
                         scanner.nextLine(); 
                         
                         manager.concluirTarefa(codigoConcluir);
-                        System.out.println("Tarefa concluída com sucesso!");
+                        System.out.println("Tarefa concluída!");
                     } catch (TarefaNaoEncontradaException e) {
                         System.out.println(e.getMessage());
                     }
@@ -67,12 +67,12 @@ public class Main {
 
                 case 4:
                     try {
-                        System.out.print("Digite o código da tarefa que deseja remover: ");
+                        System.out.print("Digite o código da tarefa: ");
                         int codigoRemover = scanner.nextInt();
                         scanner.nextLine();
                         
                         manager.removerTarefa(codigoRemover);
-                        System.out.println("Tarefa removida com sucesso!");
+                        System.out.println("Tarefa removida!");
                     } catch (TarefaNaoEncontradaException e) {
                         System.out.println(e.getMessage());
                     }
